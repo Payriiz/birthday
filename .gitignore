@@ -1,6 +1,8 @@
-# Ignore raw HEIC originals, oversized local video, and OS junk
+# Ignore raw HEIC originals, oversized local video, local server helpers, and OS junk
 *.HEIC
 *.heic
 *.mp4
+server.py
+start-website.bat
 .DS_Store
 Thumbs.db
