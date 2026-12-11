@@ -1,0 +1,6 @@
+# Ignore raw HEIC originals, oversized local video, and OS junk
+*.HEIC
+*.heic
+*.mp4
+.DS_Store
+Thumbs.db
