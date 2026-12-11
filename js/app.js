@@ -183,29 +183,25 @@
     document.getElementById("videoFooter").textContent = data.video.footer;
 
     const ytFrame = document.getElementById("youtubePlayer");
+    const ytLink = document.getElementById("videoYtLink");
     const videoEl = document.getElementById("birthdayVideo");
     const videoSource = document.getElementById("birthdayVideoSource");
     const videoFallback = document.getElementById("videoFallback");
-    const videoYtLink = document.getElementById("videoYtLink");
 
     const ytIdMatch = (data.video.youtubeUrl || "").match(
       /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/
     );
 
     if (ytIdMatch) {
-      const originParam = window.location.origin.startsWith("http")
-        ? `&origin=${encodeURIComponent(window.location.origin)}`
-        : "";
-      ytFrame.src = `https://www.youtube.com/embed/${ytIdMatch[1]}?rel=0&playsinline=1&enablejsapi=1${originParam}`;
+      ytFrame.src = `https://www.youtube.com/embed/${ytIdMatch[1]}?rel=0&playsinline=1&enablejsapi=1`;
       ytFrame.hidden = false;
+      ytLink.href = data.video.youtubeUrl;
+      ytLink.hidden = false;
       videoEl.hidden = true;
       videoFallback.hidden = true;
-      if (videoYtLink) {
-        videoYtLink.href = `https://youtu.be/${ytIdMatch[1]}`;
-        videoYtLink.hidden = false;
-      }
     } else if (data.video.videoSrc) {
       ytFrame.hidden = true;
+      ytLink.hidden = true;
       videoEl.hidden = false;
       resolveImageSrc(data.video.poster, (resolvedUrl) => {
         videoEl.poster = resolvedUrl;
