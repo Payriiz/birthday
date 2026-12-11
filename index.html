@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=5" />
+  <link rel="stylesheet" href="css/style.css?v=6" />
 </head>
 <body>
   <!-- Ambient Floating Particles Layer -->
@@ -208,6 +208,7 @@
               id="youtubePlayer"
               class="birthday-video"
               title="Birthday Video"
+              referrerpolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowfullscreen
               hidden
@@ -235,6 +236,9 @@
           </div>
 
           <p class="video-caption" id="videoCaption"></p>
+          <a class="video-yt-link" id="videoYtLink" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            Open in YouTube
+          </a>
         </div>
 
         <p class="video-footer anim-enter" style="--delay: 0.4s" id="videoFooter">TO BE CONTINUE . . .</p>
@@ -304,7 +308,7 @@
     </button>
   </nav>
 
-  <script src="js/data.js?v=5"></script>
-  <script src="js/app.js?v=5"></script>
+  <script src="js/data.js?v=6"></script>
+  <script src="js/app.js?v=6"></script>
 </body>
 </html>

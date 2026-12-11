@@ -1058,6 +1058,28 @@ button:focus-visible {
   max-width: 520px;
 }
 
+.video-yt-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 239, 230, 0.28);
+  background: rgba(246, 239, 230, 0.08);
+  color: var(--cream-warm);
+  font-size: 0.78rem;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.video-yt-link:hover {
+  background: rgba(246, 239, 230, 0.16);
+  transform: translateY(-1px);
+}
+
+.video-yt-link[hidden] {
+  display: none;
+}
+
 .video-footer {
   font-family: "Bodoni Moda", serif;
   font-weight: 600;
